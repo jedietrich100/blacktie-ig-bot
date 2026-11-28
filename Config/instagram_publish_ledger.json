@@ -484,8 +484,9 @@
   "2026-11-28": {
     "account_id": "17841434445662205",
     "caption_sha256": "5c5fbf565058e6cc04d357a4c278c507fc229cbbae983893db444861742a0234",
+    "container_id": "18116362820148189",
     "image_url": "https://raw.githubusercontent.com/jedietrich100/blacktie-ig-bot/837e8597fca753a5c47902a06bd9c83fe81a12ee/docs/posts/2026-11-28.jpg",
-    "status": "creating",
-    "updated_at": "2026-11-28T20:38:27.947309+00:00"
+    "status": "prepared",
+    "updated_at": "2026-11-28T20:38:32.771298+00:00"
   }
 }
