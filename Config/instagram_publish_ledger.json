@@ -499,8 +499,10 @@
     "container_id": "18116535014148189",
     "image_url": "https://raw.githubusercontent.com/jedietrich100/blacktie-ig-bot/f7c890ec687f57171dac308d04ec5a4b39baa740/docs/posts/2026-11-29.jpg",
     "media_id": "18116738105177539",
+    "permalink": "https://www.instagram.com/p/DgVvuv6Dxry/",
     "publish_attempt": 1,
-    "status": "published_unverified",
-    "updated_at": "2026-11-29T21:00:39.635310+00:00"
+    "published_at": "2026-11-29T21:00:35+0000",
+    "status": "published",
+    "updated_at": "2026-11-29T21:00:41.667552+00:00"
   }
 }
