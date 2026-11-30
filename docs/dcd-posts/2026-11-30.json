@@ -1,0 +1,24 @@
+{
+  "topic": "Swiping left on the iPhone Calculator display to erase just the last digit instead of clearing the whole number",
+  "headline": "Fix A Calculator Typo Fast",
+  "supporting_text": "Swipe left across the number to erase just the last digit, no need to start over.",
+  "caption": "⚡ TODAY’S 30-SECOND TECH WIN\n\nTyped the wrong number into Calculator and had to clear everything and start again? There’s a faster fix.\n\nSwipe left with one finger across the numbers on the display. This erases just the last digit you typed, like a backspace.\n\nYou can keep swiping to remove more digits, one at a time, until it looks right again.\n\nIt’s a small move, but it can save you from retyping a whole number over a single mistake.\n\nSave this tip for later.\n\nFollow @DigitalCalmDaily for one simple 30-Second Tech Win every day.",
+  "hashtags": [
+    "#DigitalCalmDaily",
+    "#TechMadeSimple",
+    "#iPhoneTips",
+    "#AppleTips",
+    "#TechForSeniors",
+    "#CalmTech",
+    "#EverydayTech"
+  ],
+  "visual_symbol": "calculator app icon",
+  "create_quick_how_to_reel": true,
+  "reel_hook": "Erase one digit, not the whole number",
+  "reel_steps": [
+    "Open Calculator and type a number",
+    "Swipe left across the display",
+    "Watch the last digit disappear"
+  ],
+  "category": "iPhone and Apple Tips"
+}
