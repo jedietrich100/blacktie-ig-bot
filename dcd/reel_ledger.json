@@ -749,5 +749,15 @@
     "publication_status": "failed",
     "detailed_status": "You have reached your Metricool account limit.",
     "verified_at": "2026-11-22T23:38:27.159Z"
+  },
+  "2026-12-02": {
+    "state": "submitting",
+    "provider": "metricool",
+    "brand_id": "6968914",
+    "network": "instagram",
+    "account": "digitalcalmdaily",
+    "video_url": "https://raw.githubusercontent.com/jedietrich100/blacktie-ig-bot/45d0cf1184990f325f2c1a98d5b35e3ee8c2b798/docs/dcd-reels/2026-12-02.mp4",
+    "caption_sha256": "a6f05a9ac23b5811f73235b55b4d5643c6a10fbfe76982b07ffa490178d3dfd0",
+    "reserved_at": "2026-12-02T23:21:29.048Z"
   }
 }
