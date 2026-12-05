@@ -793,7 +793,7 @@
     "verified_at": "2026-12-03T23:31:50.987Z"
   },
   "2026-12-05": {
-    "state": "submitted",
+    "state": "published",
     "provider": "metricool",
     "brand_id": "6968914",
     "network": "instagram",
@@ -803,10 +803,14 @@
     "reserved_at": "2026-12-05T23:25:54.372Z",
     "post_id": "455891495",
     "uuid": "1723438566700893036",
-    "status": "PENDING",
+    "status": "PUBLISHED",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=1723438566700893036",
     "scheduled_for": "2026-12-05T17:30:00-06:00",
     "accepted_at": "2026-12-05T23:26:04.926Z",
-    "provider_media_url": "https://static.metricool.com/planner/202612/6968914-file-3679858422417567346.mp4"
+    "provider_media_url": "https://static.metricool.com/planner/202612/6968914-file-3679858422417567346.mp4",
+    "publication_status": "published",
+    "public_url": "https://www.instagram.com/reel/DgldzB3hk3Y/",
+    "instagram_url": "https://www.instagram.com/reel/DgldzB3hk3Y/",
+    "verified_at": "2026-12-05T23:32:16.069Z"
   }
 }
