@@ -835,13 +835,21 @@
     "verified_at": "2026-12-06T23:32:49.423Z"
   },
   "2026-12-08": {
-    "state": "submitting",
+    "state": "accepted",
     "provider": "metricool",
     "brand_id": "6968914",
     "network": "instagram",
     "account": "digitalcalmdaily",
     "video_url": "https://raw.githubusercontent.com/jedietrich100/blacktie-ig-bot/3427c063e5b4c11191c372169bfdd9d3ea5d06d3/docs/dcd-reels/2026-12-08.mp4",
     "caption_sha256": "a9f3c3ffba7f88005d9a9688d624a3717c967b9cdd29155f44a8225122bea2d3",
-    "reserved_at": "2026-12-08T23:23:45.291Z"
+    "reserved_at": "2026-12-08T23:23:45.291Z",
+    "post_id": 460085412,
+    "uuid": "453333790053450374",
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=453333790053450374",
+    "status": "PENDING",
+    "publication_status": "PENDING",
+    "provider_media_url": "https://static.metricool.com/planner/202612/6968914-file-16686044627414273430.mp4",
+    "accepted_at": "2026-12-08T23:23:56.179Z",
+    "scheduled_for": "2026-12-08T17:30:00-06:00"
   }
 }
