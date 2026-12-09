@@ -1,9 +1,7 @@
 name: Daily Instagram Post
 
 on:
-  schedule:
-    # 13:00 UTC = 8:00 AM America/Chicago (CDT) / 7:00 AM CST
-    - cron: "0 13 * * *"
+  # Automatic daily posting paused; manual runs remain available.
   workflow_dispatch: {}
 
 # Prevent a manual test and the scheduled run from writing the same daily files
