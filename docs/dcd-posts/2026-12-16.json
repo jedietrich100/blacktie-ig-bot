@@ -1,0 +1,25 @@
+{
+  "topic": "Noticing when your phone's password autofill doesn't offer to fill in a login, which can be a sign you're on the wrong website",
+  "headline": "Let Autofill Spot Fake Sites",
+  "supporting_text": "If your phone doesn't offer to fill your password, pause—you may be on the wrong site.",
+  "caption": "⚡ TODAY'S 30-SECOND TECH WIN\n\nYou go to log in somewhere, and usually your phone offers to fill in your password automatically.\n\nBut sometimes it doesn't—and that small detail matters.\n\nYour phone's built-in password tool only offers to fill in saved logins on the exact website it remembers, not a look-alike copy.\n\nSo if you land on a login page and no suggestion pops up, that's worth noticing before you type anything.\n\nNext time this happens: stop, check the web address carefully, or go to the site a different way, like typing it in yourself or using a saved bookmark.\n\nIt's a quiet little signal your phone is already giving you—you just have to notice it.\n\nSave this tip for later.\n\nFollow @DigitalCalmDaily for one simple 30-Second Tech Win every day.",
+  "hashtags": [
+    "#DigitalCalmDaily",
+    "#TechMadeSimple",
+    "#ScamAwareness",
+    "#OnlineSafety",
+    "#PhishingProtection",
+    "#SeniorTechTips",
+    "#StaySafeOnline"
+  ],
+  "visual_symbol": "A login screen with a password field and a faint question mark where the autofill suggestion would normally appear",
+  "create_quick_how_to_reel": true,
+  "reel_hook": "Your phone already warns you—here's how",
+  "reel_steps": [
+    "Go to a login page you've used before",
+    "Tap the username or password field",
+    "If no autofill suggestion appears, pause",
+    "Double-check the web address before typing"
+  ],
+  "category": "Scam and Cybersecurity"
+}
