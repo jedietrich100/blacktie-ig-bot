@@ -1,0 +1,26 @@
+{
+  "topic": "Setting a location-based reminder in the iPhone Reminders app so a task pops up when you arrive or leave a place",
+  "headline": "Get Reminded By Location",
+  "supporting_text": "Tie a reminder to a place, like the pharmacy, so it pops up right when you arrive.",
+  "caption": "⚡ TODAY’S 30-SECOND TECH WIN\n\nEver remember something you needed to do only after you've already left the store?\n\nThe Reminders app can nudge you based on where you are, not just what time it is.\n\nOpen Reminders and create a new one, like “pick up prescription.”\n\nTap the small info icon next to it, then choose “Remind me at a location.”\n\nPick the place, and choose whether you want the nudge when you arrive or when you leave.\n\nNow the reminder shows up right when it's actually useful.\n\nSave this tip for later.\n\nFollow @DigitalCalmDaily for one simple 30-Second Tech Win every day.",
+  "hashtags": [
+    "#DigitalCalmDaily",
+    "#TechMadeSimple",
+    "#iPhoneTips",
+    "#SimpleTech",
+    "#ReminderApp",
+    "#TechForEveryone",
+    "#CalmTech",
+    "#EasyTech"
+  ],
+  "visual_symbol": "a location pin with a small checklist beside it",
+  "create_quick_how_to_reel": true,
+  "reel_hook": "Get reminded right where it matters",
+  "reel_steps": [
+    "Open Reminders and add a new task",
+    "Tap the info icon next to it",
+    "Choose 'Remind me at a location'",
+    "Pick arriving or leaving that place"
+  ],
+  "category": "Simple Tech How-Tos"
+}
