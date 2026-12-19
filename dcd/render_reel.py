@@ -18,13 +18,14 @@ ROOT = HERE.parent
 CENTRAL = ZoneInfo("America/Chicago")
 
 W, H = 720, 1280
-BG = (247, 244, 236)
-NAVY = (24, 42, 61)
-TEAL = (77, 148, 149)
-BLUE = (126, 163, 190)
-PALE = (232, 239, 236)
+BG = (250, 248, 243)
+NAVY = (12, 30, 51)
+CHAMPAGNE = (196, 161, 106)
+GOLD_INK = (116, 81, 35)
+PALE = (240, 229, 210)
 WHITE = (255, 255, 255)
-MUTED = (89, 105, 119)
+MUTED = (75, 89, 103)
+BRAND_MARK = HERE / "digital-calm-mark.png"
 
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -72,19 +73,20 @@ def centered(draw: ImageDraw.ImageDraw, lines: list[str], fnt, start_y: int, col
 def base_slide(label: str) -> tuple[Image.Image, ImageDraw.ImageDraw]:
     img = Image.new("RGB", (W, H), BG)
     draw = ImageDraw.Draw(img)
-    draw.rounded_rectangle((42, 38, 190, 168), radius=28, fill=NAVY)
-    tile_font = font(FONT_BOLD, 21)
-    for index, word in enumerate(("DIGITAL", "CALM", "DAILY")):
-        box = draw.textbbox((0, 0), word, font=tile_font)
-        draw.text((116 - (box[2] - box[0]) / 2, 59 + index * 31), word,
-                  font=tile_font, fill=WHITE if index != 1 else (154, 215, 205))
-    draw.text((218, 61), "QUICK HOW-TO", font=font(FONT_BOLD, 27), fill=NAVY)
-    draw.text((218, 104), "Simple tech. Less stress.", font=font(FONT_REG, 22), fill=MUTED)
+    # The approved open-circle and champagne dot brand mark on every slide.
+    with Image.open(BRAND_MARK) as source:
+        mark = source.convert("RGB").resize((112, 112), Image.Resampling.LANCZOS)
+        img.paste(mark, (48, 45))
+    draw.text((185, 60), "digital calm daily", font=font(FONT_BOLD, 31), fill=NAVY)
+    draw.text((185, 105), "Simple tech. Less stress.", font=font(FONT_REG, 22), fill=MUTED)
     draw.rounded_rectangle((42, 205, 678, 1162), radius=44, fill=WHITE)
     draw.text((55, 1200), "@DigitalCalmDaily", font=font(FONT_BOLD, 21), fill=MUTED)
-    draw.rounded_rectangle((535, 1199, 668, 1230), radius=15, fill=PALE)
     label_font = font(FONT_BOLD, 14)
-    draw.text((551, 1206), label[:14].upper(), font=label_font, fill=NAVY)
+    label_text = label.upper()
+    label_w = draw.textbbox((0, 0), label_text, font=label_font)[2]
+    pill_left = 668 - label_w - 32
+    draw.rounded_rectangle((pill_left, 1199, 668, 1230), radius=15, fill=PALE)
+    draw.text((pill_left + 16, 1206), label_text, font=label_font, fill=NAVY)
     return img, draw
 
 
@@ -92,10 +94,10 @@ def render_hook(post: dict, path: Path) -> None:
     img, draw = base_slide("30-SECOND WIN")
     draw.ellipse((255, 310, 465, 520), fill=PALE)
     draw.rounded_rectangle((316, 346, 404, 490), radius=18, outline=NAVY, width=8)
-    draw.line((342, 460, 378, 460), fill=TEAL, width=7)
+    draw.line((342, 460, 378, 460), fill=CHAMPAGNE, width=7)
     fnt, lines = fitted(draw, post["reel_hook"], 550, 3, 62, 46)
     y = centered(draw, lines, fnt, 590)
-    draw.rounded_rectangle((270, y + 25, 450, y + 36), radius=6, fill=TEAL)
+    draw.rounded_rectangle((270, y + 25, 450, y + 36), radius=6, fill=CHAMPAGNE)
     sub = font(FONT_REG, 31)
     sub_lines = wrap(draw, post["headline"], sub, 520)
     centered(draw, sub_lines, sub, y + 75, MUTED, 10)
@@ -108,7 +110,7 @@ def render_step(number: int, step: str, total: int, path: Path) -> None:
     number_font = font(FONT_BOLD, 82)
     text = str(number)
     box = draw.textbbox((0, 0), text, font=number_font)
-    draw.text(((W - (box[2] - box[0])) / 2, 334), text, font=number_font, fill=TEAL)
+    draw.text(((W - (box[2] - box[0])) / 2, 334), text, font=number_font, fill=GOLD_INK)
     fnt, lines = fitted(draw, step, 550, 4, 58, 42)
     centered(draw, lines, fnt, 570)
     draw.rounded_rectangle((105, 880, 615, 955), radius=36, fill=PALE)
@@ -122,7 +124,7 @@ def render_step(number: int, step: str, total: int, path: Path) -> None:
 def render_cta(path: Path) -> None:
     img, draw = base_slide("SAVE THIS TIP")
     draw.ellipse((260, 335, 460, 535), fill=PALE)
-    draw.line((320, 430, 350, 462), fill=TEAL, width=12)
+    draw.line((320, 430, 350, 462), fill=CHAMPAGNE, width=12)
     draw.line((350, 462, 410, 390), fill=NAVY, width=12)
     fnt, lines = fitted(draw, "You did it", 520, 2, 70, 52)
     y = centered(draw, lines, fnt, 610)
