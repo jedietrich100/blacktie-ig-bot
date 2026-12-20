@@ -80,7 +80,44 @@ JOKES = [
     'I’m embracing change.\nUnless someone moved my favorite mug.',
     'I left early to avoid stress.\nThen stressed about being early.',
     'My patience is rechargeable.\nPlease connect coffee.',
+    "My smart home and I are no longer on speaking terms.\nThe lights are taking its side.",
+    "I downloaded an app to simplify my life.\nNow I need a password to relax.",
+    "My calendar has a reminder to do nothing.\nNaturally, I rescheduled it.",
+    "We spent twenty minutes deciding where to eat.\nThen we ordered our usual.",
+    "I used to memorize phone numbers.\nNow I forget why I unlocked my phone.",
+    "The printer sensed that I was in a hurry.\nIt took that personally.",
+    "I asked AI to organize my life.\nIt suggested a meeting. We’re not friends anymore.",
+    "They called it a quick software update.\nMy coffee had time to become iced coffee.",
+    "I opened a drawer looking for batteries.\nI found the history of every remote I’ve ever owned.",
+    "Remember when a phone cord was the only thing keeping you in the kitchen?",
+    "My spouse said, “Let’s leave in five minutes.”\nApparently, that is a very flexible unit of time.",
+    "I cleaned the kitchen before guests arrived.\nNow I don't know where anything lives.",
+    "I have officially entered the era of bringing my own comfortable shoes.",
+    "My favorite part of a fancy hotel?\nThe breakfast I didn’t have to clean up.",
+    "I signed up for fewer emails.\nThey sent me seven emails about it.",
+    "I bought a robot vacuum.\nIt has now mapped more of the house than I have.",
+    "My laundry basket is a very ambitious storage solution.",
+    "I’m not indecisive.\nI’m conducting an unnecessarily thorough review.",
+    "I miss the days when being unavailable meant you were out of the house.",
+    "My phone recognized my face.\nThe automatic door at the grocery store was less impressed.",
+    "I finally found time for my hobbies.\nFirst I had to find my reading glasses.",
+    "I went into the hardware store for one screw.\nCame out qualified to build a shed.",
+    "The dog has a very consistent morning routine.\nMy job is to keep up.",
+    "I cleaned out my email inbox.\nThe internet took it as an invitation.",
+    "I bought a universal remote.\nIt's only universally confusing.",
+    "My retirement plans have a lot of coffee breaks.\nThe planning alone is exhausting.",
+    "I’m not collecting mugs.\nI’m curating my beverage experiences.",
+    "The restaurant has a QR-code menu.\nMy appetite is waiting for Wi-Fi.",
+    "Someone asked what I do for fun.\nI said: canceling plans before I put shoes on.",
+    "I made a grocery list on my phone.\nThen spent the trip looking for my phone.",
+    "Remember when a road trip meant a folded map and a very confident wrong turn?",
+    "I made my home smarter.\nNow I need permission from a light bulb.",
+    "My plans for the weekend are flexible.\nAs long as they don’t interfere with the nap.",
+    "I keep my passwords in a very secure place.\nApparently, the place is secure from me.",
+    "Life is a circus.\nFortunately, nobody asked me to juggle.",
 ]
+# New curated entries begin after the original 60; keep all prior ledger indexes stable.
+RELAUNCH_JOKE_START = 60
 
 def git(*args):
     return subprocess.check_output(['git', *args], cwd=ROOT, text=True).strip()
@@ -132,13 +169,9 @@ def font(size, bold=False):
 def render(text, path):
     image = Image.new('RGB', (1080, 1350), '#FFF1DC')
     draw = ImageDraw.Draw(image)
-    # A small geometric tent echoes the circus brand without crowding the joke.
-    draw.polygon([(430, 230), (540, 140), (650, 230)], fill='#D45432')
-    draw.polygon([(540, 140), (578, 230), (502, 230)], fill='#FFF1DC')
-    draw.line([(440, 245), (640, 245)], fill='#22201E', width=5)
-    draw.line([(540, 140), (540, 112)], fill='#22201E', width=4)
-    draw.polygon([(542, 112), (580, 125), (542, 133)], fill='#D45432')
-    draw.text((540, 302), 'CIRCUS PEANUTS DAILY', font=font(31, True), fill='#B24D32', anchor='mm')
+    # A clean editorial header and the original candy mascot replace the retired tent.
+    draw.text((540, 136), 'CIRCUS PEANUTS DAILY', font=font(38, True), fill='#22201E', anchor='mm')
+    draw.line([(420, 193), (660, 193)], fill='#E96921', width=5)
     for size in range(72, 43, -2):
         f = font(size, True)
         lines = []
@@ -152,17 +185,19 @@ def render(text, path):
                 else:
                     line = candidate
             lines.append(line)
-        if len(lines) * (size + 20) <= 560:
+        if len(lines) * (size + 20) <= 485:
             break
-    y = 605 - len(lines) * (size + 20) / 2
+    y = 481 - len(lines) * (size + 20) / 2
     for line in lines:
         draw.text((540, y), line, font=f, fill='#22201E', anchor='mt')
         y += size + 20
     mascot = Image.open(ROOT / 'assets/circus/candy-mascot.png').convert('RGBA')
-    mascot.thumbnail((310, 350), Image.Resampling.LANCZOS)
+    mascot = mascot.crop(mascot.getbbox())
+    scale = min(350 / mascot.width, 385 / mascot.height)
+    mascot = mascot.resize((round(mascot.width * scale), round(mascot.height * scale)), Image.Resampling.LANCZOS)
     image.paste(mascot, (540 - mascot.width // 2, 1100 - mascot.height), mascot)
     draw.line([(430, 1110), (650, 1110)], fill='#D45432', width=4)
-    draw.text((540, 1170), 'LAUGH MORE. WORRY LESS.', font=font(27), fill='#B24D32', anchor='mm')
+    draw.text((540, 1170), 'LIFE IS A CIRCUS. ENJOY THE PEANUTS.', font=font(26, True), fill='#B24D32', anchor='mm')
     draw.text((540, 1235), '@circuspeanutsdaily', font=font(24), fill='#22201E', anchor='mm')
     path.parent.mkdir(parents=True, exist_ok=True)
     image.save(path, 'JPEG', quality=95, optimize=True)
@@ -241,9 +276,9 @@ def main():
         available = [i for i in range(len(JOKES)) if i not in used]
         if not available:
             raise RuntimeError('Curated joke bank exhausted; add fresh jokes before publishing')
-        index = available[0]
+        index = next((i for i in available if i >= RELAUNCH_JOKE_START), available[0])
         text = JOKES[index]
-        caption = text + '\n\nEveryday nonsense. Questionable wisdom.\nLaugh more. Worry less.\nFollow @circuspeanutsdaily for your daily laugh.\n\n#CircusPeanutsDaily #EverydayHumor #LifesACircus'
+        caption = text + '\n\nLife is a circus. Enjoy the peanuts.\nFollow @circuspeanutsdaily for your daily laugh.\n\n#CircusPeanutsDaily #EverydayHumor #LifesACircus'
         rel = 'docs/circus-posts/' + today + '.jpg'
         render(text, ROOT / rel)
         entry = {'state': 'prepared', 'joke_index': index, 'caption': caption, 'image_path': rel}
