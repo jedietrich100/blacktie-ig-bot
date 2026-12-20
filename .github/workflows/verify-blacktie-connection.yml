@@ -1,0 +1,44 @@
+name: Verify Black Tie connection
+
+# Credential check only: no account changes, generation, or publishing.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/workflows/verify-blacktie-connection.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Instagram account and media access
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import sys
+          sys.path.insert(0, "scripts")
+          from publish_instagram import api_request, PublishError, EXPECTED_ID, EXPECTED_USERNAME
+          try:
+              token = os.environ.get("IG_ACCESS_TOKEN", "")
+              if not token:
+                  raise PublishError("Missing Instagram authorization")
+              account = api_request("GET", "me", token, params={"fields": "user_id,username,id"})
+              if str(account.get("user_id") or account.get("id") or "") != EXPECTED_ID or account.get("username") != EXPECTED_USERNAME:
+                  raise PublishError("Token does not resolve to the expected Black Tie account")
+              media = api_request("GET", EXPECTED_ID + "/media", token,
+                                  params={"fields": "id,timestamp,permalink", "limit": 1})
+              if not isinstance(media.get("data"), list):
+                  raise PublishError("Instagram media access response could not be verified")
+              print("ACCOUNT_VERIFIED: @" + EXPECTED_USERNAME)
+              print("MEDIA_READ_ACCESS_VERIFIED")
+          except PublishError as error:
+              print("STOP: " + str(error))
+              sys.exit(1)
+          PY
