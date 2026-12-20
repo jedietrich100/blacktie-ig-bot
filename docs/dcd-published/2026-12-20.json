@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "topic": "Undo A Typing Mistake",
+  "kind": "reel",
+  "provider": "metricool",
+  "brand_id": "6968914",
+  "network": "instagram",
+  "post_id": "477574861",
+  "uuid": "-2767307863593892043",
+  "scheduled_for": "2026-12-20T17:30:00-06:00",
+  "status": "pending",
+  "provider_status": "PENDING",
+  "source_path": "docs/dcd-reels/2026-12-20.mp4",
+  "caption_path": "docs/dcd-reels/2026-12-20.txt",
+  "source_commit": "3a1fc5edd2142a96441f8e872540f6603858b1c6",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=-2767307863593892043",
+  "verification_source": "Metricool Instagram-only autoPublish queue confirmed",
+  "verified_date": "2026-12-20"
+}
