@@ -1,0 +1,47 @@
+name: Circus Peanuts Buffer Daily
+on:
+  push:
+    paths:
+      - '.github/workflows/circus-peanuts-buffer.yml'
+      - 'circus/publish_buffer.py'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish once today (false = read-only connection test)'
+        type: boolean
+        default: false
+  schedule:
+    # Noon Central, with same-day catch-up slots. Ledger prevents duplicates.
+    - cron: '7 17,18,20,23 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: circus-peanuts-buffer-daily
+  cancel-in-progress: false
+jobs:
+  circus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install renderer dependencies
+        run: pip install Pillow requests
+      - name: Test syntax
+        run: python -m py_compile circus/publish_buffer.py circus/publish_daily.py
+      - name: Verify Circus channel and run isolated publisher
+        env:
+          # Reuse the existing Buffer account API credential without changing it.
+          # The sender verifies an exact Circus channel ID, username and platform.
+          CIRCUS_BUFFER_API_KEY: ${{ secrets.CIRCUS_BUFFER_API_KEY || secrets.DCD_BUFFER_API_KEY }}
+          CIRCUS_VERIFY_ONLY: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.publish) }}
+        run: python circus/publish_buffer.py
+      - name: Report unresolved publishing issue
+        if: failure()
+        run: |
+          echo '::error::Circus Buffer run failed; inspect the exact channel and receipt ledger. Do not retry an uncertain submission.'
