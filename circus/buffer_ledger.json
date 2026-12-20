@@ -1,10 +1,12 @@
 {
   "2026-12-19": {
-    "state": "prepared",
+    "state": "submitting",
     "joke_index": 60,
     "caption": "My smart home and I are no longer on speaking terms.\nThe lights are taking its side.\n\nLife is a circus. Enjoy the peanuts.\nFollow @circuspeanutsdaily for your daily laugh.\n\n#CircusPeanutsDaily #EverydayHumor #LifesACircus",
     "image_path": "docs/circus-buffer-posts/2026-12-19.jpg",
     "organization_id": "6a95dc37996644e0c3252bb1",
-    "channel_id": "6b27452401be4a856c80293d"
+    "channel_id": "6b27452401be4a856c80293d",
+    "image_commit": "df728d82fec4b3a3a9d0f0ff69c1036fc365af94",
+    "submitted_at": "2026-12-19T21:06:07.135258-06:00"
   }
 }
