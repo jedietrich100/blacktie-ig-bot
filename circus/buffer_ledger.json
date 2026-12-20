@@ -11,5 +11,13 @@
     "buffer_post_id": "6b274620cdca2b4c2a56815a",
     "buffer_status": "sent",
     "buffer_due_at": "2026-12-20T03:06:08.679Z"
+  },
+  "2026-12-20": {
+    "state": "prepared",
+    "joke_index": 61,
+    "caption": "I downloaded an app to simplify my life.\nNow I need a password to relax.\n\nLife is a circus. Enjoy the peanuts.\nFollow @circuspeanutsdaily for your daily laugh.\n\n#CircusPeanutsDaily #EverydayHumor #LifesACircus",
+    "image_path": "docs/circus-buffer-posts/2026-12-20.jpg",
+    "organization_id": "6a95dc37996644e0c3252bb1",
+    "channel_id": "6b27452401be4a856c80293d"
   }
 }
