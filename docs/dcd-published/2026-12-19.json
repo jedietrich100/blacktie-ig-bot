@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-19",
+  "topic": "Share Your Arrival Time",
+  "kind": "reel",
+  "provider": "metricool",
+  "brand_id": "6968914",
+  "network": "instagram",
+  "post_id": "476498033",
+  "uuid": "-2686165312573650458",
+  "scheduled_for": "2026-12-19T19:15:00-06:00",
+  "status": "scheduled",
+  "provider_status": "PENDING",
+  "source_path": "docs/dcd-reels/2026-12-19.mp4",
+  "caption_path": "docs/dcd-reels/2026-12-19.txt",
+  "source_commit": "5773e60c267450f86d337a65d51d42982a159fb5",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=-2686165312573650458"
+}
