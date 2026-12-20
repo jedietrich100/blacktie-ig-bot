@@ -5,11 +5,6 @@ on:
     # 13:00 UTC = 8:00 AM America/Chicago (CDT) / 7:00 AM CST
     - cron: "0 13 * * *"
   workflow_dispatch: {}
-  # Run once on the explicit restart commit; future workflow edits
-  # must not initiate social publication.
-  push:
-    branches: [main]
-    paths: [".github/workflows/daily-post.yml"]
 
 # Prevent a manual test and the scheduled run from writing the same daily files
 # at the same time.
@@ -22,7 +17,6 @@ permissions:
 
 jobs:
   post:
-    if: github.event_name != 'push' || github.event.head_commit.message == 'Restore Black Tie Intel daily posting and run safe account check'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
