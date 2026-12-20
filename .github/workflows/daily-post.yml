@@ -1,8 +1,15 @@
 name: Daily Instagram Post
 
 on:
-  # Automatic daily posting paused; manual runs remain available.
+  schedule:
+    # 13:00 UTC = 8:00 AM America/Chicago (CDT) / 7:00 AM CST
+    - cron: "0 13 * * *"
   workflow_dispatch: {}
+  # Run once on the explicit restart commit; future workflow edits
+  # must not initiate social publication.
+  push:
+    branches: [main]
+    paths: [".github/workflows/daily-post.yml"]
 
 # Prevent a manual test and the scheduled run from writing the same daily files
 # at the same time.
@@ -15,6 +22,7 @@ permissions:
 
 jobs:
   post:
+    if: github.event_name != 'push' || github.event.head_commit.message == 'Restore Black Tie Intel daily posting and run safe account check'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -28,6 +36,28 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
+      - name: Verify Instagram authorization before generation
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import sys
+          sys.path.insert(0, "scripts")
+          from publish_instagram import api_request, PublishError, EXPECTED_ID, EXPECTED_USERNAME
+          try:
+              token = os.environ.get("IG_ACCESS_TOKEN", "")
+              if not token:
+                  raise PublishError("Missing Instagram authorization")
+              account = api_request("GET", "me", token, params={"fields": "user_id,username,id"})
+              if str(account.get("user_id") or account.get("id") or "") != EXPECTED_ID or account.get("username") != EXPECTED_USERNAME:
+                  raise PublishError("Token does not resolve to the expected Black Tie account")
+              print("ACCOUNT_VERIFIED: @" + EXPECTED_USERNAME)
+          except PublishError as error:
+              print("STOP: " + str(error))
+              sys.exit(1)
+          PY
 
       - name: Install dependencies
         run: pip install -r requirements.txt
