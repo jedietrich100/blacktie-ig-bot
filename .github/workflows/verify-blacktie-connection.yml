@@ -23,6 +23,9 @@ jobs:
           python3 - <<'PY'
           import os
           import sys
+          import re
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
           sys.path.insert(0, "scripts")
           from publish_instagram import api_request, PublishError, EXPECTED_ID, EXPECTED_USERNAME
           try:
@@ -38,6 +41,27 @@ jobs:
                   raise PublishError("Instagram media access response could not be verified")
               print("ACCOUNT_VERIFIED: @" + EXPECTED_USERNAME)
               print("MEDIA_READ_ACCESS_VERIFIED")
+              if media["data"]:
+                  latest = media["data"][0]
+                  stamp = datetime.fromisoformat(latest["timestamp"].replace("Z", "+00:00"))
+                  local_date = stamp.astimezone(ZoneInfo("America/Chicago")).date().isoformat()
+                  print("LATEST_MEDIA_LOCAL_DATE: " + local_date)
+                  permalink = latest.get("permalink", "")
+                  if re.fullmatch(r"https://www\.instagram\.com/(?:p|reel|tv)/[\w-]+/?", permalink):
+                      print("LATEST_MEDIA_PERMALINK: " + permalink)
+              quota = api_request("GET", EXPECTED_ID + "/content_publishing_limit", token,
+                                  params={"fields": "quota_usage,config"})
+              rows = quota.get("data")
+              if not isinstance(rows, list) or not rows or not isinstance(rows[0], dict):
+                  raise PublishError("Publishing quota response could not be verified")
+              usage = rows[0].get("quota_usage")
+              total = rows[0].get("config", {}).get("quota_total")
+              if type(usage) is not int or type(total) is not int or usage < 0 or total <= 0:
+                  raise PublishError("Publishing quota values could not be verified")
+              print("PUBLISHING_QUOTA_VERIFIED")
+              print(f"PUBLISHING_QUOTA_USAGE: {usage}/{total}")
+              if usage >= total:
+                  raise PublishError("Publishing quota is exhausted")
           except PublishError as error:
               print("STOP: " + str(error))
               sys.exit(1)
