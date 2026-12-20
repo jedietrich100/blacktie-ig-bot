@@ -218,7 +218,7 @@ def choose_evergreen(state, config=None, day=None):
 def generate_script(config, state, day, topics):
     recent = [job.get("script", {}).get("hook") for job in state["jobs"].values()][-30:]
     prompt = f"""Write original everyday-life humor for @circuspeanutsdaily. Tone: {config['tone']}.
-Allowed pillars: {config['pillars']}. Brand: Smile · Laugh · Repeat. No politics, cruelty, medical/financial advice,
+Allowed pillars: {config['pillars']}. Brand: Life is a circus. Enjoy the peanuts. No politics, cruelty, medical/financial advice,
 real-person allegations, news reporting, quotations copied from articles, factual claims or personal user details.
 Use a timely topic only as inspiration for an invented relatable situation. If none fits, create evergreen humor.
 Write three different hooks, choose one; setup and punchline must resolve the hook with a satisfying joke.
@@ -303,7 +303,7 @@ def make_frame(text, output, background=None, label=""):
     mascot = Image.open(ROOT / "assets/circus/candy-mascot.png").convert("RGBA")
     mascot = mascot.resize((300, round(mascot.height * 300 / mascot.width)), Image.Resampling.LANCZOS)
     image.paste(mascot, (540 - mascot.width // 2, 1240), mascot)
-    draw.text((540, 1670), "SMILE · LAUGH · REPEAT", font=ImageFont.truetype(FONT, 38), anchor="mm", fill="#B24D32")
+    draw.text((540, 1670), "LIFE IS A CIRCUS. ENJOY THE PEANUTS.", font=ImageFont.truetype(FONT, 29), anchor="mm", fill="#B24D32")
     draw.text((540, 1725), "@circuspeanutsdaily", font=ImageFont.truetype(FONT, 30), anchor="mm", fill="#22201E")
     if label:
         draw.text((540, 90), label, font=ImageFont.truetype(FONT, 28), anchor="mm", fill="#B24D32")
