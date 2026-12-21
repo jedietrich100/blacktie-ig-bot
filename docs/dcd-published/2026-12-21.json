@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "topic": "Reach The Top One-Handed",
+  "kind": "reel",
+  "provider": "metricool",
+  "brand_id": "6968914",
+  "network": "instagram",
+  "post_id": "479396230",
+  "uuid": "-4532057447638743865",
+  "scheduled_for": "2026-12-21T17:30:00-06:00",
+  "status": "pending",
+  "provider_status": "PENDING",
+  "source_path": "docs/dcd-reels/2026-12-21.mp4",
+  "caption_path": "docs/dcd-reels/2026-12-21.txt",
+  "source_commit": "0bcc2b4a811e5c06e805e07c5c5753255a781d0e",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=-4532057447638743865",
+  "verification_source": "Metricool accepted PENDING; queue confirms Instagram-only automatic publication enabled, draft false. GitHub public repository and pinned MP4 bytes verified; independent raw web retrieval unavailable.",
+  "reconciliation_history": [
+    {
+      "checked_at": "2026-12-21T16:00:00-06:00",
+      "action": "Checked daily marker, legacy ledger, queue, feed/reel/story analytics. Prior-day reel confirmed via permalink and PUBLISHED; analytics timestamps align with UTC, not Chicago. No matching current-day post or pending item before submission. Created one original scheduled Reel.",
+      "queue_verified": true
+    }
+  ]
+}
