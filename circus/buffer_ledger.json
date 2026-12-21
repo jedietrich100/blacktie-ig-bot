@@ -26,11 +26,13 @@
     "buffer_due_at": "2026-12-20T20:31:29.030Z"
   },
   "2026-12-21": {
-    "state": "prepared",
+    "state": "submitting",
     "joke_index": 62,
     "caption": "My calendar has a reminder to do nothing.\nNaturally, I rescheduled it.\n\nLife is a circus. Enjoy the peanuts.\nFollow @circuspeanutsdaily for your daily laugh.\n\n#CircusPeanutsDaily #EverydayHumor #LifesACircus",
     "image_path": "docs/circus-buffer-posts/2026-12-21.jpg",
     "organization_id": "6a95dc37996644e0c3252bb1",
-    "channel_id": "6b27452401be4a856c80293d"
+    "channel_id": "6b27452401be4a856c80293d",
+    "image_commit": "a34aa448ae8127d69ac60fe5246a802088df305c",
+    "submitted_at": "2026-12-21T17:30:27.075373-06:00"
   }
 }
