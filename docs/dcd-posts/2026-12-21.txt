@@ -1,0 +1,19 @@
+⚡ TODAY’S 30-SECOND TECH WIN
+
+Stretching your thumb to tap something at the very top of the screen can feel awkward, especially when you're holding your phone with one hand.
+
+A built-in feature called Reachability can slide the whole screen down so the top becomes easy to reach.
+
+Go to Settings, then Accessibility, then Touch, and turn on Reachability.
+
+Once it's on, gently swipe down on the bottom edge of your screen (not inside an app, just the bottom edge) and the screen will slide down toward your thumb.
+
+Swipe down again, or tap near the top, and it slides back to normal.
+
+This can make texting, tapping buttons, or closing a pop-up feel less of a stretch.
+
+Save this tip for later.
+
+Follow @DigitalCalmDaily for one simple 30-Second Tech Win every day.
+
+#DigitalCalmDaily #TechMadeSimple #iPhoneTips #AccessibilityMatters #SeniorTech #EasyTech #AppleTips
