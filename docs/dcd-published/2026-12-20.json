@@ -8,13 +8,13 @@
   "post_id": "477686801",
   "uuid": "-2767307863593892043",
   "scheduled_for": "2026-12-20T18:15:00-06:00",
-  "status": "pending",
-  "provider_status": "PENDING",
+  "status": "published",
+  "provider_status": "PUBLISHED",
   "source_path": "docs/dcd-reels/2026-12-20.mp4",
   "caption_path": "docs/dcd-reels/2026-12-20.txt",
   "source_commit": "3a1fc5edd2142a96441f8e872540f6603858b1c6",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=-2767307863593892043",
-  "verification_source": "Metricool existing UUID updated; queue rechecked, Instagram-only, autoPublish=true, draft=false",
+  "verification_source": "Metricool provider PUBLISHED status and provider-returned Instagram permalink; public web retrieval unavailable; analytics not yet showing matching Reel",
   "verified_date": "2026-12-20",
   "reconciliation_history": [
     {
@@ -26,6 +26,16 @@
       "observed_draft": true,
       "observed_auto_publish": false,
       "action": "Updated existing draft by stable UUID; no new post created. No matching publication in analytics; prior-day reel timestamp corresponds to Dec 19 Central."
+    },
+    {
+      "checked_at": "2026-12-20T21:03:46-06:00",
+      "observed_post_id": "477686801",
+      "observed_provider_status": "PUBLISHED",
+      "observed_draft": false,
+      "observed_auto_publish": true,
+      "public_url": "https://www.instagram.com/reel/DhMKvs4TEji/",
+      "action": "Confirmed existing UUID published; no new submission. Analytics for Dec 20 contained only Dec 19 Central Reel; today's matching analytics not yet visible."
     }
-  ]
+  ],
+  "public_url": "https://www.instagram.com/reel/DhMKvs4TEji/"
 }
