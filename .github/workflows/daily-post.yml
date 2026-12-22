@@ -1,9 +1,6 @@
 name: Daily Instagram Post
 
 on:
-  schedule:
-    # 13:00 UTC = 8:00 AM America/Chicago (CDT) / 7:00 AM CST
-    - cron: "0 13 * * *"
   workflow_dispatch: {}
 
 # Prevent a manual test and the scheduled run from writing the same daily files
@@ -17,6 +14,8 @@ permissions:
 
 jobs:
   post:
+    # Retired by owner on 2026-12-22; do not publish or generate.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
