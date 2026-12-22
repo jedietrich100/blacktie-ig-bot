@@ -12,6 +12,8 @@ concurrency:
 
 jobs:
   recover:
+    # Retired by owner on 2026-12-22; do not publish.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
