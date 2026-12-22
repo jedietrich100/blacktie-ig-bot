@@ -14,7 +14,7 @@
   "caption_path": "docs/dcd-reels/2026-12-21.txt",
   "source_commit": "0bcc2b4a811e5c06e805e07c5c5753255a781d0e",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=-4532057447638743865",
-  "verification_source": "Metricool existing UUID confirmed Instagram PUBLISHED with provider-returned permalink; analytics not yet showing matching current-day Reel; public search did not independently verify.",
+  "verification_source": "Metricool Instagram PUBLISHED and matching Reel analytics permalink and timestamp; independent public web retrieval unavailable.",
   "reconciliation_history": [
     {
       "checked_at": "2026-12-21T16:00:00-06:00",
@@ -29,8 +29,15 @@
       "observed_auto_publish": true,
       "public_url": "https://www.instagram.com/reel/DhOqeKTirkq/",
       "action": "Confirmed existing UUID published; no new submission. Analytics: zero feed posts, two Reel rows corresponding to Dec 19 and Dec 20 Central, zero story rows; Dec 20 confirmed in analytics and provider. No matching Dec 21 analytics row yet."
+    },
+    {
+      "checked_at": "2026-12-22T16:00:00-06:00",
+      "observed_provider_status": "PUBLISHED",
+      "public_url": "https://www.instagram.com/reel/DhOqeKTirkq/",
+      "action": "Prior-day Reel reconfirmed in provider and matching analytics timestamp 20261221233140 UTC (Dec 21 17:31:40 Central); no resubmission."
     }
   ],
   "public_url": "https://www.instagram.com/reel/DhOqeKTirkq/",
-  "verified_date": "2026-12-21"
+  "verified_date": "2026-12-21",
+  "published_at": "2026-12-21T17:31:40-06:00"
 }
