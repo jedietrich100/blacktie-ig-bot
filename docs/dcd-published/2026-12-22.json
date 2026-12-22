@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "topic": "Let AI Simplify Instructions",
+  "kind": "reel",
+  "provider": "metricool",
+  "brand_id": "6968914",
+  "network": "instagram",
+  "post_id": "481340265",
+  "uuid": "5348452266325920943",
+  "scheduled_for": "2026-12-22T17:30:00-06:00",
+  "status": "pending",
+  "provider_status": "PENDING",
+  "source_path": "docs/dcd-reels/2026-12-22.mp4",
+  "caption_path": "docs/dcd-reels/2026-12-22.txt",
+  "source_commit": "196287ec8a0288c331c089ef92ec40dcfbe31ebd",
+  "source_media_blob": "4476d5690a87f4a5e0f62b0b11093b0d2cbde68f",
+  "source_media_url": "https://raw.githubusercontent.com/jedietrich100/blacktie-ig-bot/196287ec8a0288c331c089ef92ec40dcfbe31ebd/docs/dcd-reels/2026-12-22.mp4",
+  "provider_media_url": "https://static.metricool.com/planner/202612/6968914-file-8497362299589323898.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=5348452266325920943",
+  "reconciliation_history": [
+    {
+      "checked_at": "2026-12-22T16:00:00-06:00",
+      "action": "No current-day marker or legacy ledger entry, no scheduled item, and zero current-day feed/Reel/story rows before submission. Prior-day Reel confirmed via provider and analytics. Matching exact caption and 133254-byte MP4 confirmed at pinned main commit (MP4 header verified; independent public URL fetch unavailable). Created one Instagram-only Reel and verified pending queue entry, autoPublish true and draft false.",
+      "queue_verified": true
+    }
+  ]
+}
