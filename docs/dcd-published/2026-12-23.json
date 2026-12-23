@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "topic": "Reveal The Real Email Sender",
+  "kind": "reel",
+  "provider": "metricool",
+  "brand_id": "6968914",
+  "network": "instagram",
+  "post_id": "483249897",
+  "uuid": "2766958831032485102",
+  "scheduled_for": "2026-12-23T17:30:00-06:00",
+  "status": "pending",
+  "provider_status": "PENDING",
+  "source_path": "docs/dcd-reels/2026-12-23.mp4",
+  "caption_path": "docs/dcd-reels/2026-12-23.txt",
+  "source_commit": "837824e29baf215a14cae0bd3e192a258f3bf57d",
+  "source_media_blob": "c7deecb27a453597565cd3c40f84ff57fd076ff9",
+  "source_media_url": "https://raw.githubusercontent.com/jedietrich100/blacktie-ig-bot/837824e29baf215a14cae0bd3e192a258f3bf57d/docs/dcd-reels/2026-12-23.mp4",
+  "provider_media_url": "https://static.metricool.com/planner/202612/6968914-file-8766257234697344596.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=6968914&openWithPostUuid=2766958831032485102",
+  "reconciliation_history": [
+    {
+      "checked_at": "2026-12-23T16:02:00-06:00",
+      "action": "No current-day marker or legacy ledger entry, no scheduled item, and zero feed/Reel/story analytics rows, total zero before submission. Prior-day Reel reconfirmed via provider and matching analytics. Exact saved caption and non-LFS MP4 with valid MP4 header confirmed at pinned public repository main commit; independent raw web retrieval unavailable, but Metricool ingested the pinned video successfully. Created one Instagram-only Reel and verified pending queue entry, autoPublish true and draft false.",
+      "queue_verified": true
+    }
+  ]
+}
