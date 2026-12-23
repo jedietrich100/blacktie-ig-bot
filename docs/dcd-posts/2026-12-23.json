@@ -1,0 +1,25 @@
+{
+  "topic": "Checking the sender's full email address, not just the display name, before trusting a message",
+  "headline": "Reveal The Real Email Sender",
+  "supporting_text": "Tap the sender's name to see the full address behind it before you trust it.",
+  "caption": "⚡ TODAY’S 30-SECOND TECH WIN\n\nAn email can show a friendly name like \"Your Bank\" even when it's not really from your bank.\n\nThe display name is easy to fake, but the actual email address underneath is harder to disguise.\n\nNext time a message feels slightly off, tap or click on the sender's name at the top.\n\nThis often reveals the full email address, so you can compare it to the company's real one.\n\nIf the address looks strange, unrelated, or misspelled, that's a helpful clue to pause before clicking anything.\n\nSave this tip for later.\n\nFollow @DigitalCalmDaily for one simple 30-Second Tech Win every day.",
+  "hashtags": [
+    "#DigitalCalmDaily",
+    "#TechMadeSimple",
+    "#EmailSafety",
+    "#ScamAwareness",
+    "#OnlineSafety",
+    "#SeniorTechTips",
+    "#StaySafeOnline"
+  ],
+  "visual_symbol": "An envelope with a magnifying glass over the sender line",
+  "create_quick_how_to_reel": true,
+  "reel_hook": "See who really sent that email",
+  "reel_steps": [
+    "Open the email in question",
+    "Tap or click the sender's name",
+    "Look at the full email address shown",
+    "Compare it to the company's real domain"
+  ],
+  "category": "Scam and Cybersecurity"
+}
