@@ -8,8 +8,8 @@
   "post_id": "481340265",
   "uuid": "5348452266325920943",
   "scheduled_for": "2026-12-22T17:30:00-06:00",
-  "status": "pending",
-  "provider_status": "PENDING",
+  "status": "published",
+  "provider_status": "PUBLISHED",
   "source_path": "docs/dcd-reels/2026-12-22.mp4",
   "caption_path": "docs/dcd-reels/2026-12-22.txt",
   "source_commit": "196287ec8a0288c331c089ef92ec40dcfbe31ebd",
@@ -22,6 +22,18 @@
       "checked_at": "2026-12-22T16:00:00-06:00",
       "action": "No current-day marker or legacy ledger entry, no scheduled item, and zero current-day feed/Reel/story rows before submission. Prior-day Reel confirmed via provider and analytics. Matching exact caption and 133254-byte MP4 confirmed at pinned main commit (MP4 header verified; independent public URL fetch unavailable). Created one Instagram-only Reel and verified pending queue entry, autoPublish true and draft false.",
       "queue_verified": true
+    },
+    {
+      "checked_at": "2026-12-22T18:03:25-06:00",
+      "observed_post_id": "481340265",
+      "observed_provider_status": "PUBLISHED",
+      "observed_draft": false,
+      "observed_auto_publish": true,
+      "public_url": "https://www.instagram.com/reel/DhRPSS9Bi5V/",
+      "action": "Confirmed existing Instagram-only Reel published; no new submission. Exact pinned caption and MP4 blob rechecked. Current-day analytics: zero feed, Reel and story rows; total 0, not yet populated. Prior-day Reel reconfirmed via provider and matching Dec 21 17:31:40 Central analytics timestamp; other Dec 21 UTC row belongs to Dec 20 Central. Actual Dec 22 publication timestamp not yet available."
     }
-  ]
+  ],
+  "public_url": "https://www.instagram.com/reel/DhRPSS9Bi5V/",
+  "verified_date": "2026-12-22",
+  "verification_source": "Metricool Instagram provider PUBLISHED with matching UUID, caption and media and returned public permalink; current-day analytics not yet populated, independent public web retrieval unavailable."
 }
