@@ -8,8 +8,8 @@
   "post_id": "483249897",
   "uuid": "2766958831032485102",
   "scheduled_for": "2026-12-23T17:30:00-06:00",
-  "status": "pending",
-  "provider_status": "PENDING",
+  "status": "published",
+  "provider_status": "PUBLISHED",
   "source_path": "docs/dcd-reels/2026-12-23.mp4",
   "caption_path": "docs/dcd-reels/2026-12-23.txt",
   "source_commit": "837824e29baf215a14cae0bd3e192a258f3bf57d",
@@ -22,6 +22,18 @@
       "checked_at": "2026-12-23T16:02:00-06:00",
       "action": "No current-day marker or legacy ledger entry, no scheduled item, and zero feed/Reel/story analytics rows, total zero before submission. Prior-day Reel reconfirmed via provider and matching analytics. Exact saved caption and non-LFS MP4 with valid MP4 header confirmed at pinned public repository main commit; independent raw web retrieval unavailable, but Metricool ingested the pinned video successfully. Created one Instagram-only Reel and verified pending queue entry, autoPublish true and draft false.",
       "queue_verified": true
+    },
+    {
+      "checked_at": "2026-12-23T17:57:50-06:00",
+      "observed_post_id": "483249897",
+      "observed_provider_status": "PUBLISHED",
+      "observed_draft": false,
+      "observed_auto_publish": true,
+      "public_url": "https://www.instagram.com/reel/DhT0A41h-0f/",
+      "action": "Confirmed existing Instagram-only Reel published; no new submission. Exact pinned caption and MP4 blob rechecked. Current-day analytics: zero feed, Reel and story rows; total 0, not yet populated. Prior-day provider and analytics confirm one matching Reel, zero feed/story rows, total 1, at Dec 22 17:31:50 Central. Independent public Instagram page retrieval unavailable; actual Dec 23 publication timestamp not yet available."
     }
-  ]
+  ],
+  "public_url": "https://www.instagram.com/reel/DhT0A41h-0f/",
+  "verified_date": "2026-12-23",
+  "verification_source": "Metricool Instagram provider PUBLISHED with matching UUID, caption, media and permalink; current-day analytics have not populated."
 }
