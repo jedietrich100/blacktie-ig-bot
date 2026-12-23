@@ -40,9 +40,16 @@
       "observed_auto_publish": true,
       "public_url": "https://www.instagram.com/reel/DhRPSS9Bi5V/",
       "action": "Final check: same Instagram-only provider post still PUBLISHED, no pending or duplicate queue entry for Dec 22. Matching pinned caption and MP4 blob rechecked. Today-specific analytics: zero feed/Reel/story rows and total 0; no current-day analytics timestamp yet. Prior-day Reel matches provider and Dec 21 17:31:40 Central analytics timestamp. Public Instagram page could not be retrieved independently. No resubmission; earlier daily success already reported."
+    },
+    {
+      "checked_at": "2026-12-23T16:02:00-06:00",
+      "observed_provider_status": "PUBLISHED",
+      "public_url": "https://www.instagram.com/reel/DhRPSS9Bi5V/",
+      "action": "Prior-day analytics now contain exactly one matching Reel, timestamp 20261222233150 UTC (17:31:50 Central), zero feed/story rows, total 1. Public web retrieval unavailable. No resubmission."
     }
   ],
   "public_url": "https://www.instagram.com/reel/DhRPSS9Bi5V/",
   "verified_date": "2026-12-22",
-  "verification_source": "Metricool Instagram provider PUBLISHED with matching UUID, caption and media and returned public permalink; current-day analytics not yet populated, independent public web retrieval unavailable."
+  "verification_source": "Metricool Instagram provider PUBLISHED with matching UUID, caption, media and permalink; corroborated by Dec 22 Instagram Reel analytics on Dec 23 (one Reel, zero feed/story rows, total one).",
+  "published_at": "2026-12-22T17:31:50-06:00"
 }
