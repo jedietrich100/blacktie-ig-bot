@@ -592,5 +592,11 @@
     "category": "Scam and Cybersecurity",
     "topic": "Checking the sender's full email address, not just the display name, before trusting a message",
     "headline": "Reveal The Real Email Sender"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Simple Tech How-Tos",
+    "topic": "Using 'Hey Siri' to set a hands-free timer without unlocking or typing",
+    "headline": "Set A Timer By Voice"
   }
 ]
