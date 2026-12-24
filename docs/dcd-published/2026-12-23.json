@@ -31,6 +31,15 @@
       "observed_auto_publish": true,
       "public_url": "https://www.instagram.com/reel/DhT0A41h-0f/",
       "action": "Confirmed existing Instagram-only Reel published; no new submission. Exact pinned caption and MP4 blob rechecked. Current-day analytics: zero feed, Reel and story rows; total 0, not yet populated. Prior-day provider and analytics confirm one matching Reel, zero feed/story rows, total 1, at Dec 22 17:31:50 Central. Independent public Instagram page retrieval unavailable; actual Dec 23 publication timestamp not yet available."
+    },
+    {
+      "checked_at": "2026-12-23T21:03:21-06:00",
+      "observed_post_id": "483249897",
+      "observed_provider_status": "PUBLISHED",
+      "observed_draft": false,
+      "observed_auto_publish": true,
+      "public_url": "https://www.instagram.com/reel/DhT0A41h-0f/",
+      "action": "Final check: same Instagram-only provider Reel still PUBLISHED with matching caption, UUID and media; no pending or duplicate planner item for Dec 23. Pinned MP4 header/blob and saved caption verified. Dec 23 analytics headers show zero feed/Reel/story rows and total 0; analytics have not populated and exact publication time remains unavailable. Dec 22 reconfirmed by provider and one Reel analytics row at 17:31:50 Central, zero feed/story rows and total 1. Direct public Instagram page retrieval unavailable for both dates. No resubmission; daily success previously reported."
     }
   ],
   "public_url": "https://www.instagram.com/reel/DhT0A41h-0f/",
