@@ -1,0 +1,25 @@
+{
+  "topic": "Blocking the sender instead of clicking 'unsubscribe' on a suspicious email",
+  "headline": "Skip That Unsubscribe Link",
+  "supporting_text": "Clicking unsubscribe can confirm your email is active. Block the sender instead.",
+  "caption": "⚡ TODAY’S 30-SECOND TECH WIN\n\nThat little 'unsubscribe' link at the bottom of a spammy email can feel like the polite way out.\n\nBut on messages from senders you don't recognize, clicking it can sometimes just confirm to a scammer that your email address is real and being read.\n\nA calmer option: block the sender right from the email itself.\n\nOpen the message, tap the sender's name, then choose the option to block or report them, and delete the email.\n\nNo link to click, no reply needed, and fewer messages from that sender going forward.\n\nSave this tip for later.\n\nFollow @DigitalCalmDaily for one simple 30-Second Tech Win every day.",
+  "hashtags": [
+    "#DigitalCalmDaily",
+    "#TechMadeSimple",
+    "#ScamAwareness",
+    "#EmailSafety",
+    "#SeniorTechTips",
+    "#StaySafeOnline",
+    "#TechTipsForSeniors"
+  ],
+  "visual_symbol": "An envelope with a small block/stop icon over it",
+  "create_quick_how_to_reel": true,
+  "reel_hook": "Skip that unsubscribe link safely",
+  "reel_steps": [
+    "Open the suspicious email",
+    "Tap the sender's name",
+    "Choose Block or Report This Sender",
+    "Delete the message"
+  ],
+  "category": "Scam and Cybersecurity"
+}
