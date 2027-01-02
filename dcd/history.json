@@ -646,5 +646,11 @@
     "category": "Digital Organization",
     "topic": "Creating a dedicated Photos album for important documents like IDs, receipts, and insurance cards",
     "headline": "Find Important Photos Fast"
+  },
+  {
+    "date": "2027-01-02",
+    "category": "Useful Tech Tools",
+    "topic": "Setting up Medical ID so emergency responders can see key health info from the Lock Screen",
+    "headline": "Emergency Info On Lock Screen"
   }
 ]
